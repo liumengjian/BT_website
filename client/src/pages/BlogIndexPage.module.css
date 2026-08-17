@@ -1,0 +1,148 @@
+/* 博客索引页样式（Dawn 博客列表风格） */
+
+.page {
+  min-height: 400px;
+}
+
+/* 页头：居中排版 */
+.pageHeader {
+  padding: 48px 0; /* 上下留白 */
+  text-align: center; /* 居中 */
+}
+
+.heading {
+  margin: 0 0 12px;
+  font-size: 32px; /* 32px */
+  font-weight: 700; /* 粗体 */
+  text-transform: uppercase; /* 大写 */
+  letter-spacing: 1px; /* 字距 1px */
+  color: #1a1b18;
+}
+
+.desc {
+  margin: 0 0 8px;
+  font-size: 17px; /* 17px */
+  color: rgba(26, 27, 24, 0.7); /* 描述 70% 透明度 */
+}
+
+.count {
+  margin: 0;
+  font-size: 13px; /* 13px */
+  color: rgba(26, 27, 24, 0.5); /* 文章数 50% 透明度 */
+}
+
+/* 列表容器：单列，居中 */
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.list {
+  padding: 24px 0 48px;
+}
+
+/* 卡片：横向布局，分割线 */
+.card {
+  display: flex;
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid #e4e4e4; /* 分割线 */
+  text-decoration: none;
+  color: inherit;
+}
+
+.card:hover .title {
+  color: #f18c34; /* hover 标题变橙色 */
+}
+
+/* 配图：固定尺寸，裁剪溢出以便缩放 */
+.media {
+  flex: 0 0 220px;
+  width: 220px;
+  height: 140px;
+  overflow: hidden; /* 裁剪溢出的图片 */
+  border-radius: 8px; /* 圆角 */
+}
+
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 等比裁剪铺满 */
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .media img {
+  transform: scale(1.05); /* hover 图片放大 1.05 */
+}
+
+/* 文字信息区 */
+.info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.date {
+  font-size: 13px; /* 13px */
+  color: rgba(26, 27, 24, 0.5); /* 日期 50% 透明度 */
+}
+
+.title {
+  margin: 0;
+  font-size: 20px; /* 20px */
+  font-weight: 700; /* 粗体 */
+  color: #1a1b18;
+  line-height: 1.3;
+  transition: color 0.2s ease;
+}
+
+.excerpt {
+  margin: 0;
+  font-size: 15px; /* 15px */
+  color: rgba(26, 27, 24, 0.7);
+  line-height: 1.6; /* 行高 1.6 */
+  display: -webkit-box; /* 两行截断 */
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.readMore {
+  margin-top: auto; /* 靠底对齐 */
+  padding-top: 8px;
+  font-size: 13px; /* 13px */
+  font-weight: 700; /* 粗体 */
+  text-transform: uppercase; /* 大写 */
+  letter-spacing: 1px; /* 字距 1px */
+  color: #1a1b18;
+  transition: color 0.2s ease;
+}
+
+.card:hover .readMore {
+  color: #f18c34; /* hover READ MORE 变橙色 */
+}
+
+/* 空状态提示 */
+.empty {
+  padding: 24px 0 48px;
+  text-align: center;
+  font-size: 15px;
+  color: rgba(26, 27, 24, 0.7);
+}
+
+/* 移动端（≤390px）：卡片改纵向，配图全宽 16:9 */
+@media (max-width: 390px) {
+  .card {
+    flex-direction: column; /* 纵向布局 */
+  }
+
+  .media {
+    flex: none;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9; /* 16:9 */
+  }
+}

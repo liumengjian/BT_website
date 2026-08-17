@@ -1,0 +1,271 @@
+/* 产品详情页样式（Dawn 主题风格，复用 global.css 中的 CSS 变量） */
+
+.page {
+  padding-top: 48px; /* 页面上下内边距 */
+  padding-bottom: 48px;
+}
+
+/* ---------- 面包屑 ---------- */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(26, 27, 24, 0.5);
+  margin-bottom: 32px;
+}
+
+.breadcrumb a {
+  color: rgba(26, 27, 24, 0.5);
+  transition: color 0.3s ease;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-accent); /* 链接 hover 变橙色 */
+}
+
+.sep {
+  color: rgba(26, 27, 24, 0.3);
+}
+
+/* 标题截断显示 */
+.crumb {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 320px;
+}
+
+/* ---------- 两列布局：桌面 55% / 45%，gap 48px ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: 55fr 45fr;
+  gap: 48px;
+  align-items: start;
+}
+
+/* ---------- 左：画廊 ---------- */
+.gallery {
+  min-width: 0;
+}
+
+.mainImageWrap {
+  aspect-ratio: 1 / 1; /* 主图 1:1 */
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--color-soft);
+}
+
+.mainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 缩略图行 */
+.thumbs {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.thumb {
+  width: 72px; /* 72px 方形 */
+  height: 72px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 激活态：2px 深色边框 */
+.thumbActive {
+  border-color: #1a1b18;
+}
+
+/* ---------- 右：信息 ---------- */
+.info {
+  min-width: 0;
+}
+
+.vendor {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: rgba(26, 27, 24, 0.6);
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1a1b18;
+  margin-bottom: 16px;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1b18;
+}
+
+.compare {
+  font-size: 16px;
+  color: rgba(26, 27, 24, 0.5);
+}
+
+/* 类型小标签 */
+.tag {
+  display: inline-block;
+  background-color: #f9fafb;
+  border: 1px solid #e4e4e4;
+  border-radius: 4px;
+  padding: 4px 12px;
+  font-size: 13px;
+  color: rgba(26, 27, 24, 0.8);
+  margin-bottom: 16px;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgba(26, 27, 24, 0.85);
+  margin-bottom: 24px;
+}
+
+/* ---------- 数量 + 加购 ---------- */
+.buyRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #e4e4e4;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 48px;
+}
+
+.qty button {
+  width: 40px;
+  height: 40px; /* 按钮 40px 高 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #1a1b18;
+  transition: background-color 0.2s ease;
+}
+
+.qty button:hover {
+  background-color: var(--color-soft);
+}
+
+.qty input {
+  width: 40px; /* 中间输入框 40px 宽，居中 */
+  height: 40px;
+  border: none;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1b18;
+  background: transparent;
+  -moz-appearance: textfield; /* 隐藏 Firefox 数字增减按钮 */
+}
+
+.addBtn {
+  width: 240px;
+}
+
+.addedMsg {
+  height: 20px;
+  font-size: 14px;
+  color: var(--color-teal);
+  margin: 8px 0 0;
+}
+
+/* ---------- 详情正文 ---------- */
+.bodyText {
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid #e4e4e4;
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgba(26, 27, 24, 0.85);
+}
+
+.bodyText p + p {
+  margin-top: 12px;
+}
+
+/* ---------- 所属集合 ---------- */
+.collections {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 24px;
+  font-size: 14px;
+  color: rgba(26, 27, 24, 0.6);
+}
+
+.collections a {
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.collections a:hover {
+  color: var(--color-accent);
+}
+
+/* ---------- 状态页（加载中 / 产品不存在） ---------- */
+.statusBlock {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.status {
+  font-size: 17px;
+  color: rgba(26, 27, 24, 0.8);
+  margin-bottom: 24px;
+}
+
+/* ---------- 响应式：≤768px 单列，画廊在上 ---------- */
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* 数量与加购按钮堆叠 */
+  .buyRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .addBtn {
+    width: 100%;
+  }
+}

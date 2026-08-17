@@ -1,0 +1,207 @@
+/* Selected Itineraries 区块样式（还原原网址） */
+
+.section {
+  padding: 76px 24px; /* 区块垂直间距与其它区块一致 */
+}
+
+/* 标题区：左对齐（原站 @align:left） */
+.sectionHeader {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 51px;
+}
+
+.sectionHeader h3 {
+  margin: 0 0 12px;
+  font-size: 45.9px;
+  font-weight: 400;
+  font-family: 'SF Mono', Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;
+  text-transform: uppercase;
+  line-height: 55px;
+  color: #1a1b18;
+}
+
+.sectionHeader p {
+  margin: 0;
+  font-size: 17px;
+  color: rgba(26, 27, 24, 0.7);
+}
+
+/* 行程卡网格：桌面 5 列单行，gap 17px，容器左右留 51px */
+.grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 17px;
+  padding: 0 51px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 图片容器：relative，方形图，供次图/徽标定位 */
+.media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  background: #f0f2f3;
+}
+
+.imgMain,
+.imgSecond {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 次图：默认透明，hover 淡入覆盖主图 */
+.imgSecond {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.card:hover .imgSecond {
+  opacity: 1;
+}
+
+/* 右上 SALE 徽标：红底 #dc3545 白字胶囊 */
+.saleBadge {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  z-index: 2;
+  background: #dc3545;
+  color: #ffffff;
+  font-size: 13.6px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4.25px 10.2px;
+  border-radius: 17px;
+}
+
+/* 卡片信息：居中 */
+.info {
+  padding: 12px 0 0;
+  text-align: center;
+}
+
+/* 星级 + 评价数：居中一行，星为品牌青 #108474 */
+.reviewRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.stars {
+  display: inline-flex;
+  gap: 1px;
+  color: #108474;
+}
+
+.reviewCount {
+  font-size: 14px;
+  color: rgba(26, 27, 24, 0.7);
+}
+
+/* 标题：17.85px 粗体居中 */
+.title {
+  margin: 0;
+  font-size: 17.85px;
+  font-weight: 700;
+  color: #1a1b18;
+  line-height: 1.4;
+  transition: color 0.3s ease;
+}
+
+.card:hover .title {
+  color: #f18c34;
+}
+
+/* Price 标签 + 价格区间 */
+.price {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.priceLabel {
+  font-size: 13px;
+  color: rgba(26, 27, 24, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.priceRange {
+  margin-top: 2px;
+  font-size: 17px;
+  font-weight: 400;
+  color: #1a1b18;
+}
+
+/* FIND MORE 按钮：黑色胶囊 */
+.sectionButton {
+  margin-top: 48px;
+  text-align: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 32px 14px;
+  border-radius: 40px;
+  background-color: #1a1b18;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #f18c34;
+}
+
+/* 响应式：≤991px 改为横向滚动（卡片 260px 宽） */
+@media (max-width: 991px) {
+  .sectionHeader {
+    padding: 0 16px;
+  }
+  .grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 17px;
+    padding: 8px 16px;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+  }
+  .card {
+    flex: 0 0 260px;
+    width: 260px;
+    scroll-snap-align: start;
+  }
+}
+
+/* 更小屏：标题字号微调 */
+@media (max-width: 576px) {
+  .sectionHeader h3 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}

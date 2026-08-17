@@ -1,0 +1,115 @@
+/* Home 首页 - Membership 会员订阅区块样式（背景图 + 深色遮罩 + 居中表单） */
+
+/* 区块：全宽、约 450px 高、背景图 + 居中内容 */
+.membership {
+  position: relative;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('/images/membership/hands_typing.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* 全铺深色遮罩 */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 27, 24, 0.5);
+}
+
+/* 居中内容，置于遮罩之上 */
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 600px;
+  padding: 0 16px;
+}
+
+/* 标题：白字 28px 粗体 大写 加宽字距 */
+.content h3 {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+/* 正文 */
+.content p {
+  color: rgba(253, 253, 253, 0.92);
+  font-size: 17px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* 订阅表单：flex 居中，空间不足时换行兜底 */
+.form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* 邮箱输入框 */
+.form input {
+  width: 320px;
+  max-width: 100%; /* 防止窄屏下撑破容器 */
+  padding: 14px 24px;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  background: #ffffff;
+  font-size: 15px;
+}
+
+/* 订阅按钮 */
+.form button {
+  background: #f18c34;
+  color: #ffffff;
+  border: none;
+  border-radius: 40px;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.form button:hover {
+  background: #1a1b18;
+}
+
+/* 成功/错误提示 */
+.msg {
+  color: #ffffff;
+  font-size: 14px;
+  margin-top: 16px;
+}
+
+/* 响应式：手机（≤640px，覆盖全部手机宽度）竖排堆叠 */
+@media (max-width: 640px) {
+  .membership {
+    height: 360px;
+  }
+
+  .content h3 {
+    font-size: 22px;
+  }
+
+  .form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .form input,
+  .form button {
+    width: 100%;
+  }
+}

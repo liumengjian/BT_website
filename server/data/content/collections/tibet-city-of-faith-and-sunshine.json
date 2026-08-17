@@ -1,0 +1,30 @@
+{
+  "handle": "tibet-city-of-faith-and-sunshine",
+  "title": "Xizang: City of Faith and Sunshine",
+  "description": "Xizang is a holy plateau located in the Southwest China. The pure and warm sunshine of Lhasa shines on the pious meridians and the bustling bazaars. In sweet tea-houses, people talk and laugh  and enjoy stunning plateau views. In front of the temple, pilgrims chant in a low voice. Every step of the way, you will find t",
+  "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/collections/citytibet.jpg?v=1751532426",
+  "products": [
+    {
+      "handle": "spice-skyline-5-days-ultimate-chongqing",
+      "title": "Spice & Skyline: Ultimate Chongqing 【5-Day/Private Tour/2-12 pax】",
+      "price": 499,
+      "compareAtPrice": 799,
+      "image": "/images/itineraries/chongqing_three_natural_bridges_1.jpg"
+    },
+    {
+      "handle": "tibet-city-of-faith-and-sunshine",
+      "title": "Touching the Clouds：Spiritual Journey to Xizang【7-Day/Private Tour/2-12 pax】",
+      "price": 1799,
+      "compareAtPrice": 2499,
+      "image": "/images/cities/xizang_potala_2.jpg"
+    },
+    {
+      "handle": "customization-private-group",
+      "title": "Freely Customized & Fun: Hidden China Journeys 【Your Rules · Authentic Encounters】",
+      "price": 50,
+      "compareAtPrice": 9999,
+      "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/picture_wall_Sep._2025_WEBP.webp?v=1760602166&width=1920"
+    }
+  ],
+  "url": "/collections/tibet-city-of-faith-and-sunshine"
+}

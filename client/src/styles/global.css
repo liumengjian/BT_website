@@ -1,0 +1,152 @@
+/* ============================================================
+   Skyward Journey 克隆 — 全局设计令牌与基础样式
+   提取自 https://www.skywardjourney.com（Shopify Dawn 主题风格）
+   ============================================================ */
+
+:root {
+  /* 颜色令牌（getComputedStyle 提取值） */
+  --color-ink: #1a1b18;        /* 主文字色 rgb(26,27,24) */
+  --color-bg: #fdfdfd;         /* 页面背景 rgb(253,253,253) */
+  --color-white: #ffffff;
+  --color-accent: #f18c34;     /* 强调橙 rgb(241,140,52) */
+  --color-teal: #108474;       /* 青绿 rgb(16,132,116) */
+  --color-red: #dc3545;        /* 红色（提示/徽标） */
+  --color-soft: #f9fafb;       /* 浅灰底 rgb(249,250,251) */
+  --color-border: #e4e4e4;     /* 边框 rgb(228,228,228) */
+
+  --color-ink-50: rgba(26, 27, 24, 0.5);
+
+  /* 字号 */
+  --font-body: 17px;
+  --font-sm: 14px;
+  --font-lg: 20px;
+  --font-xl: 24px;
+  --font-2xl: 30px;
+
+  /* 间距 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* 布局 */
+  --container-max: 1200px;
+  --section-pad: 48px;
+
+  /* 字体栈（站点使用系统字体） */
+  --font-sans: system_ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* ---------- 基础 ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+  line-height: 1.6;
+  color: var(--color-ink);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* ---------- 布局工具 ---------- */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-5);
+}
+
+/* ---------- 区块标题（站点风格：大写 + 字距） ---------- */
+.section-heading {
+  font-size: var(--font-xl);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  line-height: 1.3;
+}
+
+/* ---------- 通用按钮（站点风格） ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 48px;
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--font-sm);
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border: 1px solid var(--color-ink);
+  border-radius: 40px;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn--solid {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+
+.btn--solid:hover {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.btn--outline {
+  background-color: transparent;
+  color: var(--color-ink);
+}
+
+.btn--outline:hover {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+
+.btn--accent {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+.btn--accent:hover {
+  background-color: var(--color-ink);
+  border-color: var(--color-ink);
+}

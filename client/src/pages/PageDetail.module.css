@@ -1,0 +1,101 @@
+/* 静态详情页样式（Dawn 静态页风格） */
+
+/* 页面外壳 */
+.page {
+  min-height: 60vh;
+}
+
+/* 页面标题区：居中，上下内边距 48px，底部边框 */
+.pageHeader {
+  padding: 48px 0;
+  border-bottom: 1px solid #e4e4e4;
+  text-align: center;
+}
+
+/* 标题：32px 粗体，居中，大写，字距 1px */
+.heading {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1b18;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* 布局容器：与全站容器宽度一致，居中 */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 正文区：最大宽 780px 居中，上下内边距 48px，15px 行高 1.8 */
+.content {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 48px 0;
+  font-size: 15px;
+  line-height: 1.8;
+  color: rgba(26, 27, 24, 0.85);
+}
+
+/* 段落间距 */
+.content p {
+  margin-bottom: 16px;
+}
+
+/* 正文插图：圆角 8px，上下留白，全宽 */
+.image {
+  display: block;
+  width: 100%;
+  margin: 16px 0;
+  border-radius: 8px;
+}
+
+/* 未找到提示区 */
+.notFound {
+  padding: 48px 0;
+  text-align: center;
+}
+
+.notFound p {
+  margin: 0 0 24px;
+  font-size: 15px;
+  color: rgba(26, 27, 24, 0.85);
+}
+
+/* 返回首页链接：胶囊按钮（站点风格） */
+.backHome {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 32px 14px;
+  border-radius: 40px;
+  background-color: #1a1b18;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.backHome:hover {
+  background-color: #f18c34;
+}
+
+/* 响应式：窄屏缩减标题与正文内边距 */
+@media (max-width: 768px) {
+  .pageHeader {
+    padding: 32px 0;
+  }
+  .heading {
+    font-size: 26px;
+  }
+  .content {
+    padding: 32px 0;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "handle": "frontpage",
+  "title": "主页",
+  "description": "Book your Justified Serenity China Journey today!  ✈Modern China Travel Experts ☑30+ years expertise in the travel industry | ☑Service 1M+ global travelers ✈We provide following service☛Crafted Tour: Private Authentic Local Experiences ☛Small Group Tour☛Visa Help | Esim | Company Travel | Ticket Booking |Local Guide",
+  "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/2025_2.webp?v=1755675124",
+  "products": [
+    {
+      "handle": "spice-skyline-5-days-ultimate-chongqing",
+      "title": "Spice & Skyline: Ultimate Chongqing 【5-Day/Private Tour/2-12 pax】",
+      "price": 499,
+      "compareAtPrice": 799,
+      "image": "/images/itineraries/chongqing_three_natural_bridges_1.jpg"
+    },
+    {
+      "handle": "tibet-city-of-faith-and-sunshine",
+      "title": "Touching the Clouds：Spiritual Journey to Xizang【7-Day/Private Tour/2-12 pax】",
+      "price": 1799,
+      "compareAtPrice": 2499,
+      "image": "/images/cities/xizang_potala_2.jpg"
+    },
+    {
+      "handle": "customization-private-group",
+      "title": "Freely Customized & Fun: Hidden China Journeys 【Your Rules · Authentic Encounters】",
+      "price": 50,
+      "compareAtPrice": 9999,
+      "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/picture_wall_Sep._2025_WEBP.webp?v=1760602166&width=1920"
+    }
+  ],
+  "url": "/collections/frontpage"
+}

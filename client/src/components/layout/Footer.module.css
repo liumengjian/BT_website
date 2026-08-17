@@ -1,0 +1,107 @@
+/* Footer 样式 */
+
+.footer {
+  background-color: #1a1b18;
+  color: #fdfdfd;
+  padding: 56px 0 24px;
+  font-size: 15px;
+}
+
+.footerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  gap: 32px;
+}
+
+/* 品牌介绍 */
+.brand p {
+  margin-top: 12px;
+  line-height: 1.7;
+  color: rgba(253, 253, 253, 0.85);
+  max-width: 260px;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: rgba(253, 253, 253, 0.8);
+  transition: color 0.2s ease;
+}
+
+.socialLink:hover {
+  color: #f18c34;
+}
+
+/* 链接列 */
+.col h4 {
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+  color: #ffffff;
+}
+
+.col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.col a {
+  color: rgba(253, 253, 253, 0.8);
+  transition: color 0.2s ease;
+}
+
+.col a:hover {
+  color: #f18c34;
+}
+
+/* 底部栏 */
+.bottom {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding: 20px 24px 0;
+  border-top: 1px solid rgba(253, 253, 253, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 13px;
+  color: rgba(253, 253, 253, 0.6);
+}
+
+.bottom a:hover {
+  color: #f18c34;
+}
+
+.payments {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 响应式 */
+@media (max-width: 992px) {
+  .footerInner {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .footerInner {
+    grid-template-columns: 1fr;
+  }
+}

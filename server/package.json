@@ -1,0 +1,26 @@
+{
+  "name": "skyward-journey-server",
+  "version": "1.0.0",
+  "description": "Skyward Journey 克隆项目 - Koa 后端服务（提供评价与内容 API）",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "node --watch src/app.js",
+    "start": "node src/app.js",
+    "init-db": "node scripts/init-db.js"
+  },
+  "keywords": [
+    "koa",
+    "api",
+    "reviews",
+    "mysql"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@koa/cors": "^5.0.0",
+    "dotenv": "^17.4.2",
+    "koa": "^3.2.1",
+    "koa-router": "^14.0.0",
+    "mysql2": "^3.23.2"
+  }
+}

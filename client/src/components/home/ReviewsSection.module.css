@@ -1,0 +1,187 @@
+/* ReviewsSection 样式（还原原网址 Judge.me 垂直轮播） */
+
+.reviews {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 76px 24px;
+}
+
+/* 区块头：青绿边框 chip（标题青底白字 + 评分） */
+.header {
+  display: flex;
+  justify-content: center;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid #108474;
+}
+
+.chipTitle {
+  margin: 0;
+  background: #108474;
+  color: #ffffff;
+  padding: 12px;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.chipMeta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.count {
+  color: #f18c34; /* 评价数橙色 */
+}
+
+/* 轮播容器：高 750px（3 张可见），溢出隐藏 */
+.carousel {
+  margin-top: 32px;
+  overflow: hidden;
+  height: 750px;
+}
+
+/* 轨道：上移动画由 JS 控制 transform */
+.track {
+  transition: transform 0.6s ease;
+}
+
+/* 单卡：左图 + 右面板，固定 250px 高 */
+.card {
+  display: flex;
+  align-items: flex-start;
+  height: 250px;
+  padding: 8px 0;
+  box-sizing: border-box;
+  font-size: 17px;
+}
+
+/* 左缩略图 130x97 */
+.thumb {
+  flex-shrink: 0;
+  width: 130px;
+  height: 97px;
+  margin-top: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 无配图占位：浅底 + 星级 */
+.thumbFallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f2f3;
+  border: 1px solid #e4e4e4;
+  border-radius: 4px;
+}
+
+/* 右侧内容面板：浅灰底 #f9fafb */
+.panel {
+  flex: 1;
+  margin-left: 12px;
+  height: 234px;
+  padding: 12px 24px;
+  box-sizing: border-box;
+  background: #f9fafb;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 作者行：作者在左，星级在右 */
+.panelHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.name {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1a1b18;
+}
+
+/* 正文：最多 3 行截断 */
+.content {
+  margin: 8px 0 0;
+  font-size: 17px;
+  line-height: 1.4;
+  color: rgba(26, 27, 24, 0.85);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 底部：语言徽标 + 日期（斜体） */
+.meta {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.lang {
+  background: #fff;
+  border: 1px solid #e4e4e4;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #1a1b18;
+}
+
+.date {
+  font-style: italic;
+  color: rgba(26, 27, 24, 0.6);
+}
+
+.loading {
+  text-align: center;
+  padding: 80px 0;
+  color: rgba(26, 27, 24, 0.7);
+}
+
+/* 移动端：chip 竖排（标题在上、评分在下），轮播卡片面板收窄 */
+@media (max-width: 768px) {
+  .chip {
+    flex-direction: column;
+    width: 100%;
+  }
+  .chipTitle,
+  .chipMeta {
+    display: block;
+    text-align: left;
+  }
+  .chipTitle {
+    font-size: 26px;
+  }
+  .thumb {
+    width: 100px;
+    height: 75px;
+  }
+  .panel {
+    padding: 10px 16px;
+  }
+}

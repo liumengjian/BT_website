@@ -1,0 +1,37 @@
+{
+  "handle": "delicacy-adventure",
+  "title": "Delicacy Adventure",
+  "description": "Savor sizzling street bites, generations-old recipes, and bustling night markets—where every flavor tells a story. Perfect for adventurous eaters, cooking enthusiasts, and travelers who plan their days around where to eat next.",
+  "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/collections/10.jpg?v=1753152893",
+  "products": [
+    {
+      "handle": "spice-skyline-5-days-ultimate-chongqing",
+      "title": "Spice & Skyline: Ultimate Chongqing 【5-Day/Private Tour/2-12 pax】",
+      "price": 499,
+      "compareAtPrice": 799,
+      "image": "/images/itineraries/chongqing_three_natural_bridges_1.jpg"
+    },
+    {
+      "handle": "tibet-city-of-faith-and-sunshine",
+      "title": "Touching the Clouds：Spiritual Journey to Xizang【7-Day/Private Tour/2-12 pax】",
+      "price": 1799,
+      "compareAtPrice": 2499,
+      "image": "/images/cities/xizang_potala_2.jpg"
+    },
+    {
+      "handle": "zhangjiajie-1",
+      "title": "Peaks & Secrets: Zhangjiajie Fairyland【4-Day/Private Tour/2-12 pax】",
+      "price": 499,
+      "compareAtPrice": 699,
+      "image": "/images/itineraries/zhangjiajie_mountain_road_1.jpg"
+    },
+    {
+      "handle": "customization-private-group",
+      "title": "Freely Customized & Fun: Hidden China Journeys 【Your Rules · Authentic Encounters】",
+      "price": 50,
+      "compareAtPrice": 9999,
+      "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/picture_wall_Sep._2025_WEBP.webp?v=1760602166&width=1920"
+    }
+  ],
+  "url": "/collections/delicacy-adventure"
+}

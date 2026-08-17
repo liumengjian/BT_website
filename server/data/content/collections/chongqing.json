@@ -1,0 +1,58 @@
+{
+  "handle": "chongqing",
+  "title": "Chongqing: A Dazzling Fusion of Cyberpunk & Nature",
+  "description": "A metropolis rising from river mist, where skyscrapers cascade down mountainsides like steel waterfalls. Monorails serpentine through buildings as neon diffuses in humid air, transforming topography into living cyberpunk art. When night falls, the city becomes a luminous installation floating above the Yangtze - part f",
+  "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/collections/jerry-wang-pe51lcED4tA-unsplash_a8527165-cdfe-4be7-b0b8-158c16ef75d5.jpg?v=1751532290",
+  "products": [
+    {
+      "handle": "spice-skyline-5-days-ultimate-chongqing",
+      "title": "Spice & Skyline: Ultimate Chongqing 【5-Day/Private Tour/2-12 pax】",
+      "price": 499,
+      "compareAtPrice": 799,
+      "image": "/images/itineraries/chongqing_three_natural_bridges_1.jpg"
+    },
+    {
+      "handle": "tibet-city-of-faith-and-sunshine",
+      "title": "Touching the Clouds：Spiritual Journey to Xizang【7-Day/Private Tour/2-12 pax】",
+      "price": 1799,
+      "compareAtPrice": 2499,
+      "image": "/images/cities/xizang_potala_2.jpg"
+    },
+    {
+      "handle": "chongqing-dazu-leshan-buddhist-wonders-majestic-mountains-5-day-private-tour-2-12-pax",
+      "title": "Chongqing · Dazu · Leshan: Buddhist Wonders & Majestic Mountains【5-Day/Private Tour/2–12 pax】",
+      "price": 429,
+      "compareAtPrice": 899,
+      "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/chengdu_emei_3_05e2bd86-f6bb-459e-99d6-310f5afb0855.webp?v=1769075392&width=1920"
+    },
+    {
+      "handle": "chongqing-wulong-zhangjiajie-the-hidden-realms-of-earth-and-sky-5-day-private-tour-2-12-pax",
+      "title": "Chongqing · Wulong · Zhangjiajie: The Hidden Realms of Earth and Sky【5-Day/Private Tour/2-12 pax】",
+      "price": 399,
+      "compareAtPrice": 799,
+      "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/zhangjiajie_tianmen_mountain_2.webp?v=1761277065&width=1920"
+    },
+    {
+      "handle": "chongqing-dazu-chengdu-culture-legends-life-5-day-private-tour-2-12-pax",
+      "title": "Chongqing·Dazu·Chengdu：Culture, Legends, Life【5-Day/Private Tour/2-12 pax】",
+      "price": 399,
+      "compareAtPrice": 799,
+      "image": "/images/itineraries/chengdu_IFS_2.webp"
+    },
+    {
+      "handle": "chongqing-luminescent-nights-photography-private-tour-1-day-private-tour-2-6-pax",
+      "title": "Chongqing Luminescent Nights: Photography Private Tour 【1-Day/Private Tour/2-6 pax】",
+      "price": 39,
+      "compareAtPrice": 59,
+      "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/chongqing_hongyadong_3.webp?v=1769075060&width=1920"
+    },
+    {
+      "handle": "customization-private-group",
+      "title": "Freely Customized & Fun: Hidden China Journeys 【Your Rules · Authentic Encounters】",
+      "price": 50,
+      "compareAtPrice": 9999,
+      "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/picture_wall_Sep._2025_WEBP.webp?v=1760602166&width=1920"
+    }
+  ],
+  "url": "/collections/chongqing"
+}

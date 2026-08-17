@@ -1,0 +1,162 @@
+/* HeroSlider 样式（提取自 skywardjourney.com） */
+
+/* 区块：全宽，桌面高 900px，overflow hidden，position relative */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  overflow: hidden;
+  /* 上移，使 banner 从透明 Header 后透出（补偿公告栏+Header 高度） */
+  margin-top: -148px;
+}
+
+/* 幻灯片容器：flex 横向，宽度 100%（叠层实现淡入淡出） */
+.slides {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+/* 每张 slide：全宽叠层，默认隐藏，淡入淡出过渡 opacity 0.6s ease */
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  z-index: 0;
+  pointer-events: none; /* 非激活时不可交互 */
+}
+
+/* 当前激活的幻灯片 */
+.slideActive {
+  opacity: 1;
+  z-index: 1;
+  pointer-events: auto;
+}
+
+/* 背景图：cover，宽高 100% */
+.bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 居中文本遮罩：rgba(26,27,24,0.25) 渐变保证白字可读 */
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(rgba(26, 27, 24, 0.25), rgba(26, 27, 24, 0.25));
+  text-align: center;
+  padding: 0 24px;
+}
+
+/* 标题：45.9px / 400 / #fdfdfd / line-height 55px / 居中 */
+.title {
+  font-size: 45.9px;
+  font-weight: 400;
+  color: #fdfdfd;
+  line-height: 55px;
+  text-align: center;
+  margin: 0 0 12px;
+  text-transform: uppercase;
+}
+
+/* 副标题：约 19px 白字 rgba(253,253,253,0.92) 居中 */
+.subtitle {
+  font-size: 19px;
+  color: rgba(253, 253, 253, 0.92);
+  text-align: center;
+  margin: 0 0 24px;
+}
+
+/* 链接按钮：白描边胶囊按钮 */
+.ctaLink {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid #ffffff;
+  border-radius: 999px;
+  color: #ffffff;
+  font-size: 15px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.ctaLink:hover {
+  background-color: #ffffff;
+  color: #1a1b18;
+}
+
+/* 指示点：底部居中，圆点 10px，间距 8px */
+.dots {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 5;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.6); /* 非激活 */
+  transition: background-color 0.3s ease;
+}
+
+/* 激活指示点 */
+.dotActive {
+  background-color: #f18c34; /* 品牌橙 */
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .hero {
+    height: 600px;
+    /* 平板：公告 49 + Header 84 = 133px */
+    margin-top: -133px;
+  }
+  .title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    /* 手机：公告 40 + Header 70 = 110px */
+    margin-top: -110px;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero {
+    height: 420px;
+  }
+  .title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .subtitle {
+    font-size: 15px;
+  }
+  .ctaLink {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}

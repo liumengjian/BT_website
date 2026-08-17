@@ -1,0 +1,125 @@
+/* Travel By Style 分类区块样式（还原原网址 12 列马赛克大图卡） */
+
+.section {
+  padding: 76px 0; /* 与其它区块垂直间距一致 */
+}
+
+/* 12 列网格：四周 17px 内边距，列距 17px，跨度 7/5 交错自动排布 */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 17px;
+  padding: 17px;
+}
+
+/* 卡片：60vh 高，整卡可点 */
+.card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  min-height: 60vh;
+  text-decoration: none;
+  background: #e4e4e4;
+}
+
+/* 跨度类：12 列中占 7 或 5 列 */
+.span7 { grid-column: span 7; }
+.span5 { grid-column: span 5; }
+
+/* 背景图：绝对铺满，cover */
+.bg {
+  position: absolute;
+  inset: 0;
+}
+
+.bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease; /* hover 轻微缩放 */
+}
+
+.card:hover .bg img {
+  transform: scale(1.04);
+}
+
+/* 深色遮罩：由 JSX 内联透明度控制（0.15 / 0.25） */
+.overlay {
+  position: absolute;
+  inset: 0;
+}
+
+/* 居中内容：置于遮罩之上 */
+.content {
+  position: relative;
+  z-index: 1;
+  min-height: 60vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 32px 24px;
+}
+
+/* 标题：等宽字体 45.9px 400 大写 白字 */
+.content h3 {
+  margin: 0 0 12px;
+  font-size: 45.9px;
+  font-weight: 400;
+  font-family: 'SF Mono', Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;
+  text-transform: uppercase;
+  line-height: 55px;
+  color: #ffffff;
+}
+
+/* 副标题：25.5px 白字 */
+.content p {
+  margin: 0 0 28px;
+  max-width: 460px;
+  font-size: 25.5px;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+/* Explore Now 按钮：白色胶囊 + 深字 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16.15px 25.5px;
+  border-radius: 51px;
+  background: #ffffff;
+  color: #1a1b18;
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.7px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+  background: #f18c34;
+  color: #ffffff;
+}
+
+/* 移动端：单列堆叠，每卡 70vh 高，标题/副标题缩小 */
+@media (max-width: 991px) {
+  .span7,
+  .span5 {
+    grid-column: span 12; /* @span:mobile:12 */
+  }
+  .card,
+  .content {
+    min-height: 70vh;
+  }
+  .content h3 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  .content p {
+    font-size: 20px;
+  }
+}

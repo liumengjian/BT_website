@@ -1,0 +1,189 @@
+/* 购物车页（Cart）—— Dawn 风格样式 */
+
+/* 页面容器 */
+.page {
+  min-height: 60vh;
+}
+
+/* 主标题 */
+.heading {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 48px 0;
+  margin: 0;
+}
+
+/* 空购物车提示 */
+.empty {
+  text-align: center;
+  padding: 80px 0;
+}
+.empty p {
+  margin-bottom: 24px;
+}
+
+/* 两列布局：商品列表 65% / 订单摘要 35% */
+.layout {
+  display: grid;
+  grid-template-columns: 65% 35%;
+  gap: 48px;
+  align-items: start;
+  padding-bottom: 64px;
+}
+
+/* 商品列表项 */
+.item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e4e4e4;
+  align-items: center;
+}
+
+/* 商品图：100px 方形容器 */
+.media {
+  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+  border-radius: 8px;
+  display: block;
+}
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 商品信息 */
+.info {
+  flex: 1;
+  min-width: 0;
+}
+.title {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1b18;
+  text-decoration: none;
+}
+.title:hover {
+  color: var(--color-accent);
+}
+.price {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: rgba(26, 27, 24, 0.7);
+}
+
+/* 数量行 */
+.qtyRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+.qtyRow button {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid #e4e4e4;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #1a1b18;
+}
+.qtyRow button:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+.remove {
+  width: auto !important;
+  padding: 0 4px;
+  border: none !important;
+  font-size: 13px;
+  color: rgba(26, 27, 24, 0.5);
+  text-decoration: underline;
+}
+.remove:hover {
+  color: var(--color-accent);
+}
+
+/* 行小计 */
+.lineTotal {
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* 订单摘要 */
+.summary {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 24px;
+  position: sticky;
+  top: 24px;
+}
+.summary h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+}
+.total {
+  font-weight: 700;
+  font-size: 16px;
+  border-top: 1px solid #e4e4e4;
+  margin-top: 8px;
+  padding-top: 16px;
+}
+.checkout {
+  width: 100%;
+  margin-top: 16px;
+}
+.clearBtn {
+  display: block;
+  margin: 12px auto 0;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  color: rgba(26, 27, 24, 0.6);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.clearBtn:hover {
+  color: var(--color-accent);
+}
+
+/* 移动端：单列，摘要置顶并取消吸顶 */
+@media (max-width: 768px) {
+  .heading {
+    font-size: 24px;
+    padding: 32px 0;
+  }
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .list {
+    order: 2;
+  }
+  .summary {
+    order: 1;
+    position: static;
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "author": "Ann K",
+    "content": "It has been an enjoyable holiday. Our local guide, Xiao Zhou was immaculate in her service, knowledgeable & helpful. We enjoyed her sharing especially of her personal experience growing up & some local culture of the ethnic minorities.",
+    "rating": 5,
+    "language": "en",
+    "date": "2025-04-18"
+  },
+  {
+    "id": 2,
+    "author": "Luca Rossi",
+    "content": "Che città incredibile! Chongqing mi ha completamente conquistato con la sua energia unica e i suoi paesaggi mozzafiato. La visita al Museo delle Tre Gole è stata un viaggio affascinante nella storia e nella cultura cinese. L'adiacente Sala del Popolo è un capolavoro architettonico, soprattutto di notte quando le luci lo illuminano. Il cibo piccante, l'atmosfera vivace e la gentilezza della gente hanno reso questo viaggio indimenticabile. Tornerò sicuramente!",
+    "rating": 5,
+    "language": "it",
+    "date": "2025-05-03"
+  },
+  {
+    "id": 3,
+    "author": "Marco Bianchi",
+    "content": "Viaggio fantastico a Chongqing! La magica Hongyadong di notte è un sogno, con le sue luci e l'architettura tradizionale. Il monorail che passa tra gli edifici è un'esperienza unica! Il cibo è straordinario: hotpot piccante e noodles mi hanno deliziato. Una città vibrante e indimenticabile.",
+    "rating": 5,
+    "language": "it",
+    "date": "2025-05-21"
+  },
+  {
+    "id": 4,
+    "author": "Thomas Schmidt",
+    "content": "Meine Chongqing-Reise war äußerst beeindruckend. Der Luohan-Tempel beeindruckte durch seine historische Aura und kunstvolle Architektur. Der \"Eye of Chongqing\" bietet einen atemberaubenden Panoramablick auf die Stadt. Die Seilbahn über den Yangtze ist ein einzigartiges Erlebnis, trotz der Wartezeit. Eine Reise, die kulturelle Tiefe und moderne Perspektiven vereint.",
+    "rating": 5,
+    "language": "de",
+    "date": "2025-06-07"
+  },
+  {
+    "id": 5,
+    "author": "王先生",
+    "content": "非常愉快的重庆之旅！洪崖洞的夜景美得让人窒息，长江索道横跨两岸，轻轨穿楼而过，处处都是惊喜。特别感谢我们的导游小周，讲解细致耐心，还带我们尝遍了地道的重庆火锅。整个行程安排得非常合理，节奏舒适，是一次难忘的深度游体验，一定会推荐给朋友！",
+    "rating": 5,
+    "language": "zh",
+    "date": "2025-06-19"
+  },
+  {
+    "id": 6,
+    "author": "1 1",
+    "content": "Nice Chongqing Trip. Hu Li's service and explanations were all understandable to me. She was very dedicated and patient. I was very happy to joke with her and it was extremely enjoyable. I really liked her a lot!",
+    "rating": 5,
+    "language": "en",
+    "date": "2025-07-02"
+  },
+  {
+    "id": 7,
+    "author": "TRACY",
+    "content": "3 days 2 nights Chongqing City Tour. Tour guide (Sherry) is very helpful and responsible to provide best introduction about chongqing history and attractions to us in bilingual (mandarin and english)",
+    "rating": 5,
+    "language": "en",
+    "date": "2025-07-11"
+  },
+  {
+    "id": 8,
+    "author": "nardo l",
+    "content": "Excellent. Love this new experience and feel very satisfied. Surely will recommend to other relatives and friends. Keep the good work!",
+    "rating": 5,
+    "language": "en",
+    "date": "2025-07-22"
+  },
+  {
+    "id": 9,
+    "author": "Lestari",
+    "content": "Pelayanan sangat baik dan sabar. Dia sangat ramah dan ceria. Pelayanan ramah, baik dan berusaha menjelaskan di setiap tempat. Sangat sabar dan humoris.",
+    "rating": 5,
+    "language": "ms",
+    "date": "2025-07-28"
+  },
+  {
+    "id": 10,
+    "author": "Handy & Hellen & Herberf",
+    "content": "Overall, it was such an enjoyable trip here in Chongqing and we are really grateful for the experience. Thank you Mr. Xie for being such a wonderful tour guide, you are really friendly and nice. You also respond to our worries really well and we appreciate it. Even if at certain times the food doesn't really match our taste or the hotel has a little difficulty, you always handle it very well. Once again, a big thank you to you and your team!",
+    "rating": 5,
+    "language": "en",
+    "date": "2025-08-02"
+  },
+  {
+    "id": 11,
+    "author": "Sofia Weber",
+    "content": "Eine schöne Reise insgesamt, die Stadtführung und die Landschaften waren großartig. Allerdings gab es bei der Hotelbuchung kleinere Unstimmigkeiten, die erst vor Ort geklärt werden konnten. Für den nächsten Trip würde ich mir etwas mehr Klarheit bei der Zimmerwahl wünschen. Trotzdem ein guter Service und eine tolle Erfahrung.",
+    "rating": 2,
+    "language": "de",
+    "date": "2025-06-25"
+  },
+  {
+    "id": 12,
+    "author": "Megan S.",
+    "content": "We had the most wonderful time exploring the hidden gems of Chongqing with Skyward Journey. From the winding alleys of Ciqikou to the stunning views at night, every moment was magical. Our guide went above and beyond to make sure we experienced the real local life, and the food recommendations were spot on. Truly a journey to remember!",
+    "rating": 5,
+    "language": "en",
+    "date": "2025-08-09"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "handle": "xian-symphony-of-time",
+  "title": "Xi' an: Symphony of Time",
+  "description": "In Xi’an, every brick is a gramophone of history. Dawn light fractures between Bell Tower&#39;s eaves and skyscraper glass; sunset sinks the Giant Goose Pagoda into holographic rivers of light. This city conducts perfect harmony between ancient echoes and modern pulse.",
+  "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/collections/eccdb25a42542620f991cabbf01f572a.jpg?v=1753150124",
+  "products": [
+    {
+      "handle": "spice-skyline-5-days-ultimate-chongqing",
+      "title": "Spice & Skyline: Ultimate Chongqing 【5-Day/Private Tour/2-12 pax】",
+      "price": 499,
+      "compareAtPrice": 799,
+      "image": "/images/itineraries/chongqing_three_natural_bridges_1.jpg"
+    },
+    {
+      "handle": "tibet-city-of-faith-and-sunshine",
+      "title": "Touching the Clouds：Spiritual Journey to Xizang【7-Day/Private Tour/2-12 pax】",
+      "price": 1799,
+      "compareAtPrice": 2499,
+      "image": "/images/cities/xizang_potala_2.jpg"
+    },
+    {
+      "handle": "customization-private-group",
+      "title": "Freely Customized & Fun: Hidden China Journeys 【Your Rules · Authentic Encounters】",
+      "price": 50,
+      "compareAtPrice": 9999,
+      "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/picture_wall_Sep._2025_WEBP.webp?v=1760602166&width=1920"
+    }
+  ],
+  "url": "/collections/xian-symphony-of-time"
+}

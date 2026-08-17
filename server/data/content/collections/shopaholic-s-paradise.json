@@ -1,0 +1,30 @@
+{
+  "handle": "shopaholic-s-paradise",
+  "title": "Shopaholic’s Paradise",
+  "description": "Retail therapy at its finest! Dive into bustling markets, luxury boutiques, and quirky local stores. Whether you hunt for designer deals or handmade treasures, this trip fuels your inner shopper.",
+  "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/2025_2.webp?v=1755675124",
+  "products": [
+    {
+      "handle": "spice-skyline-5-days-ultimate-chongqing",
+      "title": "Spice & Skyline: Ultimate Chongqing 【5-Day/Private Tour/2-12 pax】",
+      "price": 499,
+      "compareAtPrice": 799,
+      "image": "/images/itineraries/chongqing_three_natural_bridges_1.jpg"
+    },
+    {
+      "handle": "tibet-city-of-faith-and-sunshine",
+      "title": "Touching the Clouds：Spiritual Journey to Xizang【7-Day/Private Tour/2-12 pax】",
+      "price": 1799,
+      "compareAtPrice": 2499,
+      "image": "/images/cities/xizang_potala_2.jpg"
+    },
+    {
+      "handle": "customization-private-group",
+      "title": "Freely Customized & Fun: Hidden China Journeys 【Your Rules · Authentic Encounters】",
+      "price": 50,
+      "compareAtPrice": 9999,
+      "image": "https://cdn.shopify.com/s/files/1/0632/5075/9778/files/picture_wall_Sep._2025_WEBP.webp?v=1760602166&width=1920"
+    }
+  ],
+  "url": "/collections/shopaholic-s-paradise"
+}

@@ -1,0 +1,112 @@
+/* PopularCities 样式 */
+
+/* 区块：上下约 48px 内边距，居中 */
+.section {
+  padding: var(--space-7) 0; /* 48px */
+  text-align: center;
+}
+
+/* 标题区 */
+.sectionHeader h3 {
+  font-size: var(--font-xl); /* 24px */
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #1a1b18;
+}
+
+.sectionHeader p {
+  font-size: var(--font-body); /* 17px */
+  margin-top: var(--space-2); /* 8px */
+  color: rgba(26, 27, 24, 0.7);
+}
+
+/* 卡片网格：桌面 5 列，整宽约 240px/张（5×240 + 4×24 = 1296） */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1296px;
+  margin: var(--space-7) auto 0; /* 48px */
+  padding: 0 var(--space-5); /* 24px */
+}
+
+/* 卡片：hover 轻微上浮 */
+.card {
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* 图片：方形、裁切铺满、圆角；hover 轻微放大 */
+.card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.04);
+}
+
+/* 城市名：图片下方，14px 粗体居中 */
+.label {
+  display: block;
+  margin-top: 14px;
+  font-size: var(--font-sm); /* 14px */
+  font-weight: 700;
+  text-align: center;
+}
+
+/* 按钮容器 */
+.sectionButton {
+  margin-top: var(--space-7); /* 48px */
+}
+
+/* ALL CITIES：实心黑胶囊按钮，hover 变橙 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 32px;
+  font-size: var(--font-sm); /* 14px */
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background-color: #1a1b18;
+  color: #ffffff;
+  border-radius: 40px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #f18c34;
+}
+
+/* ≤768px：3 列，图片约 180px */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 580px; /* 3×180 + 2×16 ≈ 572 */
+  }
+}
+
+/* ≤390px：2 列，图片约 140px，标题 20px */
+@media (max-width: 390px) {
+  .sectionHeader h3 {
+    font-size: 20px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 292px; /* 2×140 + 12 = 292 */
+  }
+}

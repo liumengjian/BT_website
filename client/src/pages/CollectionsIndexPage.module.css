@@ -1,0 +1,128 @@
+/* 全部集合索引页样式（对标 PopularCities 卡片风格） */
+
+.page {
+  padding: 48px 0; /* 上下 48px 内边距 */
+}
+
+/* ---------- 页头：居中排版 ---------- */
+.pageHeader {
+  text-align: center; /* 居中 */
+  margin-bottom: 48px;
+}
+
+.heading {
+  margin: 0 0 12px;
+  font-size: 28px; /* 28px */
+  font-weight: 700; /* 粗体 */
+  text-transform: uppercase; /* 大写 */
+  letter-spacing: 2px; /* 字距 2px */
+  color: #1a1b18;
+}
+
+.sub {
+  margin: 0;
+  font-size: 17px; /* 17px */
+  color: rgba(26, 27, 24, 0.7); /* 副标题 70% 透明度 */
+}
+
+/* ---------- 容器：与全局对齐 ---------- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 网格：桌面 3 列 */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* 卡片：相对定位承载遮罩与底部信息 */
+.card {
+  position: relative;
+  display: block;
+  height: 280px; /* 高约 280px */
+  border-radius: 8px; /* 圆角 */
+  overflow: hidden; /* 裁剪圆角内溢出 */
+  background-color: #f4f4f4; /* 占位底色 */
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 图片容器：铺满卡片，裁剪溢出以便缩放 */
+.media {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 等比裁剪铺满 */
+  display: block;
+  transition: transform 0.4s ease; /* 0.4s 过渡 */
+}
+
+.card:hover .media img {
+  transform: scale(1.05); /* hover 图片放大 1.05 */
+}
+
+/* 深色遮罩：hover 加深 */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(26, 27, 24, 0.3); /* 初始 30% 压暗 */
+  transition: background-color 0.4s ease;
+}
+
+.card:hover .overlay {
+  background-color: rgba(26, 27, 24, 0.45); /* hover 加深到 45% */
+}
+
+/* 底部信息：绝对定位底部，白字 */
+.info {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1; /* 位于遮罩之上 */
+  padding: 16px;
+}
+
+.title {
+  margin: 0 0 4px;
+  font-size: 20px; /* 20px */
+  font-weight: 700; /* 粗体 */
+  color: #ffffff;
+  line-height: 1.3;
+}
+
+.count {
+  font-size: 13px; /* 13px */
+  color: rgba(253, 253, 253, 0.8); /* 80% 透明度 */
+}
+
+/* 加载中 / 空集合 / 请求失败提示 */
+.empty {
+  padding: 48px 0;
+  text-align: center;
+  font-size: 15px;
+  color: rgba(26, 27, 24, 0.6);
+}
+
+/* 响应式：≤768px 显示 2 列 */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 响应式：≤390px 显示 1 列 */
+@media (max-width: 390px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

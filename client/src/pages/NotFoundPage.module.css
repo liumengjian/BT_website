@@ -1,0 +1,58 @@
+/* 404 页面样式 */
+
+/* 整页容器：至少撑满 60vh 并居中 */
+.page {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+}
+
+/* 内容区：文字整体居中 */
+.inner {
+  text-align: center;
+}
+
+/* 大号 404 数字（浅色占位感） */
+.code {
+  font-size: 96px;
+  font-weight: 700;
+  color: rgba(26, 27, 24, 0.15);
+  text-align: center;
+  letter-spacing: 4px;
+  line-height: 1;
+}
+
+/* 主标题 */
+.heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1b18;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* 说明文字 */
+.text {
+  font-size: 17px;
+  color: rgba(26, 27, 24, 0.7);
+  text-align: center;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* 操作按钮组：居中横排 */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+/* 小屏 ≤390px：按钮改为纵向堆叠 */
+@media (max-width: 390px) {
+  .actions {
+    flex-direction: column;
+  }
+}

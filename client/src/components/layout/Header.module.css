@@ -1,0 +1,269 @@
+/* Header 样式（提取自 skywardjourney.com） */
+
+.announcementBar {
+  background-color: #f18c34; /* rgb(241,140,52) 橙色 */
+  color: #ffffff;
+  text-align: center;
+  height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  font-size: 16px;
+  letter-spacing: 0.3px;
+  position: relative;
+  z-index: 999;
+  font-weight: bold;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: transparent; /* 无白底，banner 从后透出 */
+  transition: background-color 0.3s ease;
+}
+
+/* 首页：悬浮在 banner 上 → 导航/图标白色 */
+.overBanner .navLink,
+.overBanner .iconLink {
+  color: #ffffff;
+}
+.overBanner .navLink:hover {
+  color: #f18c34;
+}
+
+/* 首页滚动过 banner 后：恢复白底深字，保证可读性 */
+.scrolled {
+  background-color: #fdfdfd;
+  border-bottom: 1px solid #e4e4e4;
+}
+.scrolled .navLink,
+.scrolled .iconLink {
+  color: #1a1b18;
+}
+
+.headerInner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 12px 24px;
+  gap: 16px;
+}
+
+/* 左侧：移动端菜单 + 桌面主导航 */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.menuBtn {
+  display: none;
+}
+
+/* 主导航 */
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navLink {
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #1a1b18;
+  letter-spacing: 0.5px;
+  padding: 8px 0;
+  white-space: nowrap; /* 导航文字不换行 */
+  transition: color 0.2s ease;
+}
+
+.navLink:hover {
+  color: #f18c34;
+}
+
+.navLink--dropdown {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* 居中：Logo */
+.logoWrap {
+  display: flex;
+  justify-content: center;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+}
+
+/* 右侧：图标 */
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+}
+
+.iconLink {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: #1a1b18;
+  border-radius: 50%;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.iconLink:hover {
+  background-color: #f9fafb;
+  color: #f18c34;
+}
+
+.cartCount {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background-color: #f18c34;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 下拉菜单（简单版） */
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  border: 1px solid #e4e4e4;
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.15) 0 10px 30px 0;
+  padding: 12px 0;
+  min-width: 180px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+  z-index: 60;
+}
+
+.dropdown.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdownItem {
+  display: block;
+  padding: 8px 20px;
+  font-size: 15px;
+  color: #1a1b18;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdownItem:hover {
+  background-color: #f9fafb;
+  color: #f18c34;
+}
+
+.dropdownTrigger {
+  position: relative;
+}
+
+/* 移动端抽屉菜单 */
+.drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 320px;
+  max-width: 85vw;
+  background: #fff;
+  z-index: 100;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  box-shadow: rgba(0, 0, 0, 0.2) 0 0 40px;
+  overflow-y: auto;
+}
+
+.drawer.open {
+  transform: translateX(0);
+}
+
+.drawerOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 27, 24, 0.5);
+  z-index: 99;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+}
+
+.drawerOverlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.drawerLink {
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #1a1b18;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.drawerClose {
+  align-self: flex-end;
+  font-size: 24px;
+  color: #1a1b18;
+  padding: 4px 10px;
+}
+
+/* 响应式 */
+@media (max-width: 992px) {
+  .navList {
+    display: none;
+  }
+  .menuBtn {
+    display: inline-flex;
+  }
+  .logo {
+    width: 120px;
+  }
+}
+
+@media (max-width: 576px) {
+  .headerInner {
+    padding: 10px 16px;
+    gap: 8px;
+  }
+  .logo {
+    width: 100px;
+  }
+  .announcementBar {
+    font-size: 13px;
+    height: 40px;
+  }
+}
